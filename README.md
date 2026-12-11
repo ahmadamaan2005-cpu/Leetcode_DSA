@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/0283-move-zeroes) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
 |  |
 | ------- |
@@ -38,8 +39,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/0283-move-zeroes) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Math
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/0189-rotate-array) |
+## Simulation
+|  |
+| ------- |
+| [2149-rearrange-array-elements-by-sign](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 <!---LeetCode Topics End-->
