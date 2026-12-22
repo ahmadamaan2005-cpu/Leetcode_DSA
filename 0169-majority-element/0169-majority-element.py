@@ -4,9 +4,22 @@ class Solution(object):
         :type nums: List[int]
         :rtype: int
         """
-        freq=dict()
+        count=0
+        el=0
         for n in nums:
-            freq[n]=freq.get(n,0)+1
-        for keys in freq.keys():
-            if freq[keys]>len(nums)/2:
-                return keys
+            if count==0:
+                el=n
+                count=1
+            elif n==el:
+                count+=1
+            else:
+                count-=1
+        cnt=0
+        for n in nums:
+            if n==el:
+                cnt+=1
+        if cnt>len(nums)/2:
+            return el
+        else:
+            return -1
+        
