@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/0485-max-consecutive-ones) |
+| [0560-subarray-sum-equals-k](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/0560-subarray-sum-equals-k) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/0268-missing-number) |
+| [0560-subarray-sum-equals-k](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/0560-subarray-sum-equals-k) |
 ## Sorting
 |  |
 | ------- |
@@ -93,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0560-subarray-sum-equals-k](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/0560-subarray-sum-equals-k) |
 ## Quicksort
 |  |
 | ------- |
