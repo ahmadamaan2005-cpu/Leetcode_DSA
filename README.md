@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/0088-merge-sorted-array) |
+| [0118-pascals-triangle](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/0053-maximum-subarray) |
+| [0118-pascals-triangle](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ahmadamaan2005-cpu/Leetcode_DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Two Pointers
 |  |
